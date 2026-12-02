@@ -29,3 +29,20 @@
 
 en:
   hello: "Hello world"
+
+  uchi:
+    repository:
+      company:
+        field:
+          employees_count:
+            hint: "Roughly how many people work there. It doesn't have to be exact."
+          tagline:
+            hint: "A short line describing what the company does."
+      project:
+        field:
+          contract:
+            hint: "The signed contract, as a PDF."
+          ends_on:
+            hint: "The last day of the project. Leave it empty while the project is ongoing."
+          starts_on:
+            hint: "The first day of the project."
